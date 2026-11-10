@@ -1,0 +1,23 @@
+1) The unsused slots are all substantial but relative to the pool of load factors used, 0.75 had the
+    least unused slots and 0.25 had the lowest lookup probes. Although, a load factor of 0.5 managed
+    to capture a fine balance between both runtime and storage thereby making it the superior choice here.
+    Needless to say, the load factor can be further fine tuned within the proximity of 0.50 to find the optimal
+    load factor.
+
+2) I think chaining would greatly reduce the runtime since favourable, it does not entail the traversal of
+    subsequent buckets within the array.
+
+3) In the worst case, an average of 5.6 occurred at the benefit of a lower amount of unused slots.
+
+4) Honestly, I am somewhat weary about accepting the collision and average insertion probes since
+    they seem to be statically assigned to zero despite modulating the load factor. Additionally, the unused
+    slots were surprising and initially I thought something must be wrong until I remembered that the dataset
+    is expansive and that value is justified.
+
+5) I have been working on this project for a while that I lost track of time of how long I worked on it so
+    forgot what hurdles I faced in part 2 although, in part 3 I recall I was struggling with os.listdir() 
+    because I was attempting to add the csv file names to the root directory of translations but was not able
+    due to a series of errors in the terminals until I viewed the pre-imports and Path was there! Which remineded
+    me that to add a folder to my root dir I must first convert the root dir to a Path object.
+
+6) Multiple days, I can not tell you for certain how long, but it was enough for me to stop counting the days
