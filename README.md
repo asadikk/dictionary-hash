@@ -2,8 +2,6 @@
 
 In this assignment we will build a dictionary and translation application using hash tables. 
 
-> [!TIP]
-> If you get stuck on anything, check back through previous labs first. You can also come to office hours or ask the mailing list for help. The same resource restrictions from labs apply: only course materials, the [Python documentation](https://docs.python.org/3/), and code from previous labs and assignments. AI tools are not allowed.
 
 ## Context
 
@@ -20,8 +18,6 @@ Remember that linear probing keeps every entry in a single underlying array and 
 ### Implement the constructor
 
 Create an underlying data array for your hashtable with an initial size and maximum load factor (the percentage of capacity at which your data array gets resized), both should be configurable as parameters. 
-
-- **Hint:** your underlying array can be of type `list[HashEntry[V] | None]` to store a list of either `None` types or `HashEntry` types. If you find the generics syntax confusing, please ask in office hours, or you can safely remove it (but this might make your types confusing later). Type hints are always there to make your development life easier.
 
 - The initial size determines the length of the underlying array. 
 - The load factor determines how many elements the hash table can store before needing to be resized. A load factor of 0.5 means that the hash table can be half full before needing to be resized. 
@@ -60,15 +56,10 @@ Grow the underlying array and reinsert every live entry into it.
 
 ## Part 2: Build the dictionary
 
-> [!TIP]
-> Unzip `wiktionary.zip` to view the `wiktionary.csv` file. The `main()` function in dictionary.py will automatically try to extract it from the zip file if the CSV isn't present.
 
 The homework repository includes `wiktionary.zip`, which contains a CSV file named `wiktionary.csv`. In this file each row contains a single word, its part of speech, and one meaning. Since the same word can have multiple meanings and be used in different parts of speech (e.g., "free" can be a noun, adjective, verb, or adverb), the same word will appear on more than one row. Review the file to ensure you understand the data. 
 
 There are 1.7 million definitions in `wiktionary.csv`, which can take a long time to load. When working with large datasets, it's common to use just a subset of that data for development, so in this assignment I've also included `wiktionary_500.csv`, which contains only 500 common English words. You can use this during development, but your solution must work against the full dataset.
-
-> [!NOTE]
-> Wiktionary data is open source and publicly edited. I have tried to filter out offensive words and definitions, but if you see one that you'd prefer not to be in the dataset, please let me know and I will be happy to remove it.
 
 
 ### Load the word definitions
@@ -231,8 +222,6 @@ To analyze the behavior of your `HashTable`, we will run a series of operations 
 
 6. **Load factor impact:** Run the previous test steps again using at least three different load factors (examples: 25%, 50%, 75%) and compare the results.
 
-**Note:** for this part, we don't need your test code, just a writeup of the results. If you used multiple `HashTable` instances, you only need to measure the largest one containing all the Wiktionary entries.
-
 
 ## Analysis
 
@@ -245,14 +234,6 @@ To analyze the behavior of your `HashTable`, we will run a series of operations 
 
 Write your analysis to a file named `answers.txt` in your repository and commit it with the rest of your code.
 
-
-## Submission instructions
-
-- Ensure you have added your answers to `answers.txt`.
-- Run `git add .` to add all changed files to the next commit.
-- Run `git commit` to commit your work to the local repository.
-- Run `git push` to upload your repository to Github. Please verify that all your work has actually been pushed and is accessible on github or you may not get credit for your work!
-- Nothing needs to be submitted to canvas.  Your work will be reviewed and manually graded.
 
 ## Acknowledgements
 
