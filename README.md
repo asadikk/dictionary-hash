@@ -1,4 +1,4 @@
-# Homework 3: Dictionaries and Translation
+# Dictionaries and Translation
 
 In this assignment we will build a dictionary and translation application using hash tables. 
 
